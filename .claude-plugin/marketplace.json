@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agentic-engineering-workflow",
+  "description": "A Claude Code plugin for building Python software with agents",
+  "owner": {
+    "name": "Dzejlan Redzepefendic",
+    "url": "https://github.com/DzejlanRedzepefendic"
+  },
+  "plugins": [
+    {
+      "name": "pyflow",
+      "description": "Skills, agents and hooks for Python: plan, split work across agents, test, debug, review and verify",
+      "source": "./",
+      "category": "development",
+      "version": "0.1.0",
+      "homepage": "https://github.com/DzejlanRedzepefendic/agentic-engineering-workflow#readme",
+      "repository": "https://github.com/DzejlanRedzepefendic/agentic-engineering-workflow",
+      "license": "MIT",
+      "keywords": ["python", "pytest", "ruff", "code-review", "agents", "workflow"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pyflow",
+  "description": "Skills, agents and hooks for Python: plan, split work across agents, test, debug, review and verify",
+  "version": "0.1.0",
+  "author": {
+    "name": "Dzejlan Redzepefendic",
+    "url": "https://github.com/DzejlanRedzepefendic"
+  },
+  "homepage": "https://github.com/DzejlanRedzepefendic/agentic-engineering-workflow#readme",
+  "repository": "https://github.com/DzejlanRedzepefendic/agentic-engineering-workflow",
+  "license": "MIT",
+  "keywords": ["python", "pytest", "ruff", "code-review", "agents", "workflow"]
+}
