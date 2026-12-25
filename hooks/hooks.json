@@ -1,0 +1,29 @@
+{
+  "description": "Guard risky git and pip commands, and run ruff on edited Python files",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/ruff_on_edit.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
